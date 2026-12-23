@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Galería</string>
+    <string name="permission_message">Galería necesita acceso a tus fotos y videos para mostrarlos.</string>
+    <string name="permission_button">Permitir acceso</string>
+    <string name="permission_settings">Abrir ajustes</string>
+    <string name="select_more">Elegir más fotos</string>
+    <string name="empty_library">Todavía no hay fotos ni videos.</string>
+    <string name="load_error">No se pudieron cargar las fotos.</string>
+    <string name="retry">Reintentar</string>
+    <string name="photo">Foto %1$s</string>
+    <string name="video">Video %1$s</string>
+    <string name="back">Volver</string>
+    <string name="share">Compartir</string>
+    <string name="delete">Borrar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete_title">¿Borrar este archivo?</string>
+    <string name="delete_message">Se eliminará del teléfono y no se puede deshacer.</string>
+    <string name="delete_error">No se pudo borrar.</string>
+</resources>
