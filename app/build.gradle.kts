@@ -13,12 +13,28 @@ android {
         applicationId = "com.fenixfo.galeria"
         minSdk = 29
         targetSdk = 37
-        versionCode = 1
-        versionName = "0.1.0"
+        // En GitHub Actions cada ejecución sube la versión, para que el celular acepte la actualización.
+        val build = System.getenv("GITHUB_RUN_NUMBER")?.toInt()
+        versionCode = build ?: 1
+        versionName = "0.1.${build ?: 0}"
+    }
+
+    // La clave vive fuera del repo; sin ella, el release queda sin firmar.
+    val keystore = System.getenv("KEYSTORE_FILE")
+    if (keystore != null) {
+        signingConfigs {
+            create("release") {
+                storeFile = file(keystore)
+                storePassword = System.getenv("KEYSTORE_PASSWORD")
+                keyAlias = "galeria"
+                keyPassword = System.getenv("KEYSTORE_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
         release {
+            signingConfig = signingConfigs.findByName("release")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"))
