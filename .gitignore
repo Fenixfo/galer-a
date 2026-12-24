@@ -9,3 +9,6 @@ captures/
 *.aab
 *.jks
 *.keystore
+
+# Skills de Claude Code: solo locales
+.claude/

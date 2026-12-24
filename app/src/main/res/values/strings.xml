@@ -16,4 +16,11 @@
     <string name="delete_title">¿Borrar este archivo?</string>
     <string name="delete_message">Se eliminará del teléfono y no se puede deshacer.</string>
     <string name="delete_error">No se pudo borrar.</string>
+    <string name="tab_photos">Fotos</string>
+    <string name="tab_albums">Álbumes</string>
+    <string name="unnamed_album">Sin nombre</string>
+    <plurals name="item_count">
+        <item quantity="one">%1$d elemento</item>
+        <item quantity="other">%1$d elementos</item>
+    </plurals>
 </resources>
