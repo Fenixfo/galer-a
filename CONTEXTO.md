@@ -27,15 +27,15 @@ Galería de fotos y videos para Android. Repo: `Fenixfo/galer-a`.
 
 1. Probar a mano el pellizco (emulador: `Ctrl` + arrastrar).
 2. Probar en Android 10 (emulador API 29): el borrado usa otro camino.
-3. Probar en un celular real.
-4. Añadir en GitHub los secretos `KEYSTORE_BASE64` y `KEYSTORE_PASSWORD` y lanzar el workflow `APK`.
-5. **Edición:** recortar, rotar y filtros, guardando una copia sin tocar el original.
-6. **Carpeta privada:** huella o PIN y cifrado. Pendiente decidir cómo recuperar las fotos, porque desinstalar la app las borraría.
+3. Probar en un celular real, instalando el APK de la última Release.
+4. **Edición:** recortar, rotar y filtros, guardando una copia sin tocar el original.
+5. **Carpeta privada:** huella o PIN y cifrado. Pendiente decidir cómo recuperar las fotos, porque desinstalar la app las borraría.
 
 ## Publicación del APK
 
 - `.github/workflows/apk.yml`: cada push a `main` (salvo cambios solo en `.md`) prueba, compila el release y publica `galeria.apk` en una Release `v0.1.<ejecución>`.
 - Clave de firma en `../firma/` (fuera del repo). **Hacer copia de seguridad:** sin ella no se puede actualizar la app instalada.
+- Publicado y verificado: `v0.1.6`, firmada con esa clave.
 
 ## Herramientas
 
